@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Bunbun 🌼</title>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap" rel="stylesheet">
+
+<style>
+body {
+  background-color: #fff8f0;
+  font-family: 'Dancing Script', cursive;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.envelope {
+  width: 250px;
+  height: 150px;
+  background: #ffb6c1;
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.4s ease;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.envelope::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-left: 125px solid transparent;
+  border-right: 125px solid transparent;
+  border-bottom: 75px solid #ff8fab;
+  border-radius: 8px;
+}
+
+.letter {
+  display: none;
+  background: #fffdf7;
+  border-radius: 15px;
+  padding: 30px;
+  width: 80%;
+  max-width: 700px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  animation: fadeIn 1s ease forwards;
+  font-size: 1.4rem;
+  line-height: 1.8;
+  color: #333;
+  position: relative;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.bunny {
+  position: relative;
+  width: 120px;
+  height: 160px;
+  margin-top: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+.ear {
+  position: absolute;
+  width: 30px;
+  height: 70px;
+  background: #fff;
+  border: 3px solid #000;
+  border-radius: 15px 15px 0 0;
+  top: 0;
+}
+
+.ear.left { left: 20px; }
+.ear.right { right: 20px; }
+
+.face {
+  position: absolute;
+  width: 120px;
+  height: 100px;
+  background: #fff;
+  border-radius: 60px;
+  top: 60px;
+  border: 3px solid #000;
+}
+
+.eye {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background: #000;
+  border-radius: 50%;
+  top: 40px;
+}
+
+.eye.left { left: 30px; }
+.eye.right { right: 30px; }
+
+.nose {
+  position: absolute;
+  width: 12px;
+  height: 10px;
+  background: pink;
+  top: 55px;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 50%;
+}
+
+.daisy {
+  position: absolute;
+  bottom: -15px;
+  left: 35%;
+  transform: rotate(10deg);
+}
+
+.petal {
+  position: absolute;
+  width: 15px;
+  height: 30px;
+  background: #fff;
+  border-radius: 50%;
+  top: 10px;
+  left: 10px;
+  transform-origin: bottom center;
+}
+
+.center {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background: #ffdd00;
+  border-radius: 50%;
+  top: 20px;
+  left: 20px;
+}
+
+.bubble {
+  position: absolute;
+  bottom: 180px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255,255,255,0.8);
+  border-radius: 50%;
+  padding: 10px 15px;
+  font-size: 1.2rem;
+  color: #ff69b4;
+  animation: bubbleUp 3s ease-in-out infinite;
+}
+
+@keyframes bubbleUp {
+  0% { transform: translate(-50%, 0); opacity: 1; }
+  100% { transform: translate(-50%, -60px); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+<div class="envelope" id="openBtn"></div>
+
+<div class="letter" id="letterContent">
+  <p>I'm sorry for everything, baby. I know lately I’ve been falling short, saying or doing things that hurt you even when that’s the last thing I’d ever want. I made this digital muna, something I could code with my own hands, hoping kahit papaano maramdaman mo how sorry I truly am, sana itong maliit na coding gift na ‘to ay ramdam mo pa rin ‘yung effort and love ko sa’yo.</p>
+
+  <p>Baby, I know I’ve been bad bad sayo, and I really regret it. Alam ko dapat bait bait ako, dapat mas mahinahon, mas patient, mas gentle sayo. Kasi ikaw ‘yung taong dapat ko inaalagaan, hindi nasasaktan. You don’t deserve the pain I caused, and I’m really sorry for making you doubt the softness I promised to keep. From now on, I’ll do my best to show you that you’re safe with me, no more pain, just care and understanding.</p>
+
+  <p>I hope ito muna, baby. This small thing, this digital daisy bouquet, is my way of saying that I’ll always try to make things right. You’re my baby, my bunbun, and you’ll always have me as your kakampi sa lahat, not someone who hurts you, but someone who will stay, protect, and love you through everything.</p>
+
+  <div class="bunny">
+    <div class="ear left"></div>
+    <div class="ear right"></div>
+    <div class="face">
+      <div class="eye left"></div>
+      <div class="eye right"></div>
+      <div class="nose"></div>
+    </div>
+    <div class="daisy">
+      <div class="petal" style="transform: rotate(0deg);"></div>
+      <div class="petal" style="transform: rotate(45deg);"></div>
+      <div class="petal" style="transform: rotate(90deg);"></div>
+      <div class="petal" style="transform: rotate(135deg);"></div>
+      <div class="petal" style="transform: rotate(180deg);"></div>
+      <div class="petal" style="transform: rotate(225deg);"></div>
+      <div class="petal" style="transform: rotate(270deg);"></div>
+      <div class="petal" style="transform: rotate(315deg);"></div>
+      <div class="center"></div>
+    </div>
+    <div class="bubble">I love you 💗</div>
+  </div>
+</div>
+
+<script>
+const openBtn = document.getElementById('openBtn');
+const letterContent = document.getElementById('letterContent');
+
+openBtn.addEventListener('click', () => {
+  openBtn.style.display = 'none';
+  letterContent.style.display = 'block';
+});
+</script>
+</body>
+</html>
